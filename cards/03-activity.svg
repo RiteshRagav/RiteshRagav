@@ -32,29 +32,29 @@
     <text x="747" y="124" font-size="25" font-weight="720">2026-03-04 · 5</text>
     <path d="M42 152 H958" stroke="#283140"/>
     <text x="42" y="186" font-size="14" font-weight="650">Contributions per month</text>
-    <rect x="76.7" y="302.0" width="40.0" height="2.0" rx="6" fill="url(#glow)" opacity=".9"/>
-    <text x="96.7" y="324" text-anchor="middle" class="small muted">Dec</text>
-    <rect x="150.0" y="286.7" width="40.0" height="15.3" rx="6" fill="url(#glow)" opacity=".9"/>
-    <text x="170.0" y="324" text-anchor="middle" class="small muted">Jan</text>
-    <rect x="223.3" y="256.0" width="40.0" height="46.0" rx="6" fill="url(#glow)" opacity=".9"/>
-    <text x="243.3" y="324" text-anchor="middle" class="small muted">Feb</text>
-    <rect x="296.7" y="210.0" width="40.0" height="92.0" rx="6" fill="url(#glow)" opacity=".9"/>
-    <text x="316.7" y="324" text-anchor="middle" class="small muted">Mar</text>
-    <rect x="370.0" y="217.7" width="40.0" height="84.3" rx="6" fill="url(#glow)" opacity=".9"/>
-    <text x="390.0" y="324" text-anchor="middle" class="small muted">Apr</text>
-    <rect x="443.3" y="294.3" width="40.0" height="7.7" rx="6" fill="url(#glow)" opacity=".9"/>
-    <text x="463.3" y="324" text-anchor="middle" class="small muted">May</text>
-    <rect x="516.7" y="302.0" width="40.0" height="2.0" rx="6" fill="url(#glow)" opacity=".9"/>
-    <text x="536.7" y="324" text-anchor="middle" class="small muted">Jun</text>
-    <rect x="590.0" y="248.3" width="40.0" height="53.7" rx="6" fill="url(#glow)" opacity=".9"/>
-    <text x="610.0" y="324" text-anchor="middle" class="small muted">Jul</text>
-    <rect x="663.3" y="286.7" width="40.0" height="15.3" rx="6" fill="url(#glow)" opacity=".9"/>
-    <text x="683.3" y="324" text-anchor="middle" class="small muted">Aug</text>
-    <rect x="736.7" y="233.0" width="40.0" height="69.0" rx="6" fill="url(#glow)" opacity=".9"/>
-    <text x="756.7" y="324" text-anchor="middle" class="small muted">Sep</text>
-    <rect x="810.0" y="286.7" width="40.0" height="15.3" rx="6" fill="url(#glow)" opacity=".9"/>
-    <text x="830.0" y="324" text-anchor="middle" class="small muted">Oct</text>
-    <rect x="883.3" y="271.3" width="40.0" height="30.7" rx="6" fill="url(#glow)" opacity=".9"/>
-    <text x="903.3" y="324" text-anchor="middle" class="small muted">Nov</text>
+    <rect x="76.7" y="286.7" width="40.0" height="15.3" rx="6" fill="url(#glow)" opacity=".9"/>
+    <text x="96.7" y="324" text-anchor="middle" class="small muted">Jan</text>
+    <rect x="150.0" y="256.0" width="40.0" height="46.0" rx="6" fill="url(#glow)" opacity=".9"/>
+    <text x="170.0" y="324" text-anchor="middle" class="small muted">Feb</text>
+    <rect x="223.3" y="210.0" width="40.0" height="92.0" rx="6" fill="url(#glow)" opacity=".9"/>
+    <text x="243.3" y="324" text-anchor="middle" class="small muted">Mar</text>
+    <rect x="296.7" y="217.7" width="40.0" height="84.3" rx="6" fill="url(#glow)" opacity=".9"/>
+    <text x="316.7" y="324" text-anchor="middle" class="small muted">Apr</text>
+    <rect x="370.0" y="294.3" width="40.0" height="7.7" rx="6" fill="url(#glow)" opacity=".9"/>
+    <text x="390.0" y="324" text-anchor="middle" class="small muted">May</text>
+    <rect x="443.3" y="302.0" width="40.0" height="2.0" rx="6" fill="url(#glow)" opacity=".9"/>
+    <text x="463.3" y="324" text-anchor="middle" class="small muted">Jun</text>
+    <rect x="516.7" y="248.3" width="40.0" height="53.7" rx="6" fill="url(#glow)" opacity=".9"/>
+    <text x="536.7" y="324" text-anchor="middle" class="small muted">Jul</text>
+    <rect x="590.0" y="286.7" width="40.0" height="15.3" rx="6" fill="url(#glow)" opacity=".9"/>
+    <text x="610.0" y="324" text-anchor="middle" class="small muted">Aug</text>
+    <rect x="663.3" y="233.0" width="40.0" height="69.0" rx="6" fill="url(#glow)" opacity=".9"/>
+    <text x="683.3" y="324" text-anchor="middle" class="small muted">Sep</text>
+    <rect x="736.7" y="286.7" width="40.0" height="15.3" rx="6" fill="url(#glow)" opacity=".9"/>
+    <text x="756.7" y="324" text-anchor="middle" class="small muted">Oct</text>
+    <rect x="810.0" y="271.3" width="40.0" height="30.7" rx="6" fill="url(#glow)" opacity=".9"/>
+    <text x="830.0" y="324" text-anchor="middle" class="small muted">Nov</text>
+    <rect x="883.3" y="302.0" width="40.0" height="2.0" rx="6" fill="url(#glow)" opacity=".9"/>
+    <text x="903.3" y="324" text-anchor="middle" class="small muted">Dec</text>
   </g>
 </svg>
