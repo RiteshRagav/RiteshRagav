@@ -1,6 +1,6 @@
 {
   "username": "RiteshRagav",
-  "updated_at": "2026-12-31T06:19:56.015768+00:00",
+  "updated_at": "2027-01-01T06:53:29.856662+00:00",
   "total_contributions": 56,
   "current_streak": 0,
   "longest_streak": 2,
@@ -10,11 +10,6 @@
     "count": 5
   },
   "months": [
-    {
-      "month": "Jan",
-      "key": "2026-01",
-      "count": 2
-    },
     {
       "month": "Feb",
       "key": "2026-02",
@@ -68,6 +63,11 @@
     {
       "month": "Dec",
       "key": "2026-12",
+      "count": 0
+    },
+    {
+      "month": "Jan",
+      "key": "2027-01",
       "count": 0
     }
   ],
@@ -1546,6 +1546,10 @@
     },
     {
       "date": "2026-12-31",
+      "count": 0
+    },
+    {
+      "date": "2027-01-01",
       "count": 0
     }
   ]
